@@ -33,7 +33,17 @@
 #ifndef VELODYNE_POINTCLOUD__POINTCLOUDXYZIRT_HPP_
 #define VELODYNE_POINTCLOUD__POINTCLOUDXYZIRT_HPP_
 
+// tf2 renamed its headers to .hpp and dropped the .h shims after Kilted.
+#if __has_include(<tf2/buffer_core.hpp>)
+#include <tf2/buffer_core.hpp>
+#else
+// tf2 renamed its headers to .hpp and dropped the .h shims after Kilted.
+#if __has_include(<tf2/buffer_core.hpp>)
+#include <tf2/buffer_core.hpp>
+#else
 #include <tf2/buffer_core.h>
+#endif
+#endif
 
 #include <memory>
 #include <string>

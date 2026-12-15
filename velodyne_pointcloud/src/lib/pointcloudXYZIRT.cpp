@@ -30,7 +30,17 @@
 // ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 // POSSIBILITY OF SUCH DAMAGE.
 
+// tf2 renamed its headers to .hpp and dropped the .h shims after Kilted.
+#if __has_include(<tf2/buffer_core.hpp>)
+#include <tf2/buffer_core.hpp>
+#else
+// tf2 renamed its headers to .hpp and dropped the .h shims after Kilted.
+#if __has_include(<tf2/buffer_core.hpp>)
+#include <tf2/buffer_core.hpp>
+#else
 #include <tf2/buffer_core.h>
+#endif
+#endif
 
 #include <memory>
 #include <string>
